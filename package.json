@@ -1,0 +1,21 @@
+{
+  "name": "ai-visibility-check",
+  "version": "1.0.0",
+  "description": "Check whether AI search names your brand, who it names instead, and which pages it cites.",
+  "type": "module",
+  "bin": {
+    "ai-visibility-check": "bin/cli.mjs"
+  },
+  "files": ["bin"],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["generative-engine-optimization", "geo", "ai-search", "seo", "gtm", "gemini", "cli"],
+  "author": "Jacob Rhinehart (https://www.jacobrhinehart.com/)",
+  "homepage": "https://www.jacobrhinehart.com/work",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rhinehart514/ai-visibility-check.git"
+  },
+  "license": "MIT"
+}

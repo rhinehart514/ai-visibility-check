@@ -1,0 +1,4 @@
+# One question per line. Write them the way a buyer would ask, not with your brand name in them.
+What is the best privacy-friendly alternative to Google Analytics?
+Best simple web analytics tool for a small SaaS
+Which website analytics tools don't need a cookie banner?
