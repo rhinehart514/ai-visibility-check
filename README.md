@@ -126,4 +126,4 @@ MIT
 
 ---
 
-Built by [Jacob Rhinehart](https://www.jacobrhinehart.com/), a GTM engineer in Buffalo, NY. I help startups get found, cited and chosen by AI search — [work with me](https://www.jacobrhinehart.com/work).
+Built by [Jacob Rhinehart](https://www.jacobrhinehart.com/), fractional GTM for early-stage startups in Buffalo, NY. [Work with me](https://www.jacobrhinehart.com/work).
